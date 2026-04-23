@@ -1,0 +1,12 @@
+{
+  "name": "CropCareAI",
+  "description": "An AI-powered agricultural platform for crop recommendation, disease detection, and smart farming advice.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-powered disease detection",
+    "Tailored crop recommendations",
+    "Real-time agricultural chat"
+  ]
+}
